@@ -1,0 +1,23 @@
+{
+    "schemaVersion": 1,
+    "id": "verdaderoofalso",
+    "version": "${version}",
+    "name": "VerdaderoOFalso",
+    "description": "Mod de juego Verdadero o Falso para servidores Fabric 1.21.1",
+    "authors": [
+        "Admin"
+    ],
+    "contact": {},
+    "license": "MIT",
+    "environment": "*",
+    "entrypoints": {
+        "main": [
+            "com.vof.VerdaderoOFalsoMod"
+        ]
+    },
+    "depends": {
+        "fabricloader": ">=0.16.0",
+        "fabric-api": "*",
+        "minecraft": "~1.21.1"
+    }
+}
